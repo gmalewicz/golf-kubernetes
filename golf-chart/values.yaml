@@ -13,6 +13,10 @@ golfApp:
   allowedOrigins: bG9jYWxob3N0Ojg5MDA=
   facebookSecret: M2FhMDEzMTBhYWFlNTNhZDcxOTk2YjQ2ZmY3ZjljNDU=
   googleSecret: R09DU1BYLXRYRDhTM3Viei1CLVFBWkt1STFXamhPVUdzbnE=
+  # PZG (Polish Golf Association) technical account, base64 encoded
+  pzgUser: Y2hhbmdlX2l0
+  pzgPassword: Y2hhbmdlX2l0
+  pzgEnabled: false
   profile: dev
 golfWeb:
   certStorageSize: 1M

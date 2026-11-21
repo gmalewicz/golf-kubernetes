@@ -14,6 +14,9 @@ golfApp:
   facebookSecret: facebook-secret
   googleSecret: google-secret
   emailPwd: email-password
+  pzgUser: pzg-username
+  pzgPassword: pzg-password
+  pzgEnabled: false
   profile: prod
 golfWeb:
   certStorageSize: 1Gi
